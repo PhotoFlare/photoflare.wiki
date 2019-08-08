@@ -1,0 +1,4 @@
+# Welcome to the Photoflare wiki!
+Photoflare is an Open Source project to provide quick, casual editing functionality in an easy to use package which balances great features with ease of use also a priority.
+
+
