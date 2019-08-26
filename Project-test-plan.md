@@ -13,3 +13,7 @@
 # Resizing images
 - [ ] When Resize dialog is opened width/height is set to the current image width/height.
 - [ ] Clicking Ok sets image to the new width/height dimensions.
+
+# Cropping images
+- [ ] When an area is selected we can crop via right click.
+- [ ] When an area is selected we can crop via the menu entry Image>>Crop.
