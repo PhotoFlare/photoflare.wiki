@@ -34,11 +34,26 @@
 
 ## Line tool
 - [ ] Increase width draws thicker lines.
-- [ ] Reduce opacity draws lines with less opacity.
-- [ ] Antialias applies draws smoother lines.
+- [ ] Reduced width draws thinner lines.
+- [ ] Increased opacity draws lines with more opacity.
+- [ ] Reduced opacity draws lines with less opacity.
+- [ ] Enabled Anti-alias applies draws smoother lines.
+- [ ] Disabled Anti-alias applies draws rougher lines.
 - [ ] Single arrow option enables one arrow head on end of line.
 - [ ] Double arrow option enables two arrow heads on each end of line.
 
 ## Paint bucket
 - [ ] Left clicking fills area of image with primary colour.
 - [ ] Right clicking fills area of image with secondary colour.
+
+## Spray can
+- [ ] Left click sprays primary colour.
+- [ ] Right click sprays secondary colour.
+- [ ] Increased radius sprays a wider area.
+- [ ] Reduced radius sprays a lesser area.
+- [ ] Increased pressure sprays area faster.
+- [ ] Reduced pressure sprays area slower.
+- [ ] Increased dispersion sprays area with more spread between pixels.
+- [ ] Reduced dispersion sprays area with less spread between pixels.
+- [ ] Enabled Rainbox option draws alternating "rainbow" colours.
+- [ ] Disabled Rainbox option draws primary/secondary colours.
