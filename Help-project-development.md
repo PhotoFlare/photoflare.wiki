@@ -72,3 +72,4 @@ Fix all paths inside this directory. (header paths)
 VisualMagick/magick/
 
 # Contributing
+We would be more than happy to have contributors on board. Build the source for starters and run the application locally. Take a look at the [issues](https://github.com/PhotoFlare/photoflare/issues) and especially anything with the label "help wanted". Find something you think you can solve and submit a PR.
