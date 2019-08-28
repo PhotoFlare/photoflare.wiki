@@ -29,3 +29,16 @@
 
 ## Magic wand
 - [ ] Clicking area of image creates selection on this area.
+- [ ] Clicking area of image with the color option selects only that color.
+- [ ] Clicking area of image with the tolerance increased selects more area than tolerance 0.
+
+## Line tool
+- [ ] Increase width draws thicker lines.
+- [ ] Reduce opacity draws lines with less opacity.
+- [ ] Antialias applies draws smoother lines.
+- [ ] Single arrow option enables one arrow head on end of line.
+- [ ] Double arrow option enables two arrow heads on each end of line.
+
+## Paint bucket
+- [ ] Left clicking fills area of image with primary colour.
+- [ ] Right clicking fills area of image with secondary colour.
