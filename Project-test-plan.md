@@ -33,6 +33,7 @@
 - [ ] Clicking area of image with the tolerance increased selects more area than tolerance 0.
 
 ## Line tool
+- [ ] Left click, drag and release draws a line.
 - [ ] Increase width draws thicker lines.
 - [ ] Reduced width draws thinner lines.
 - [ ] Increased opacity draws lines with more opacity.
