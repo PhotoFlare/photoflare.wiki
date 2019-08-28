@@ -18,7 +18,7 @@
 - [ ] When an area is selected we can crop via right click.
 - [ ] When an area is selected we can crop via the menu entry Image>>Crop.
 
-#Tools
+# Tools
 ## Pointer tool
 - [ ] Select an area - Click, drag and release selects an area.
 - [ ] Deselect an area - After selecting an area click away from the area to deselect.
