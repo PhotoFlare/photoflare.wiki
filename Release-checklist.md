@@ -1,17 +1,17 @@
 ### Source
-- Update manpage
+- Update manpage  
 https://github.com/PhotoFlare/photoflare/blob/master/photoflare.1
-- Update appData
+- Update appData  
 https://github.com/PhotoFlare/photoflare/blob/master/io.photoflare.photoflare.appdata.xml
-- Update snap
+- Update snap  
 https://github.com/PhotoFlare/photoflare/blob/master/snap/snapcraft.yaml
-- Update release on readme
+- Update release on readme  
 https://github.com/PhotoFlare/photoflare/blob/master/.github/README.md
-- Update dev/stable versions
+- Update dev/stable versions  
 https://github.com/PhotoFlare/photoflare/tree/master/versions
 
 ### PPA
-- Update changelog
+- Update changelog  
 https://github.com/PhotoFlare/photoflare-pkg/blob/master/debian/changelog
-- Update control (optional)
+- Update control (optional)  
 https://github.com/PhotoFlare/photoflare-pkg/blob/master/debian/control
