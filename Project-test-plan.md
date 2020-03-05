@@ -58,3 +58,18 @@
 - [ ] Reduced dispersion sprays area with less spread between pixels.
 - [ ] Enabled Rainbox option draws alternating "rainbow" colours.
 - [ ] Disabled Rainbox option draws primary/secondary colours.
+
+## Paint brush
+- [ ] Left click creates a painted shape depending on selection in the primary colour in the colour palette.
+- [ ] Right click creates a painted shape depending on selection in the secondary colour in the colour palette.
+- [ ] Hold click while Dragging will paint in the selected shape while following the cursor.
+- [ ] Radius will increase/decrease the painting radius.
+- [ ] Pressure will increase/decrease the pressure/intensity of the paint brush.
+- [ ] Antialias will paint with smoother output.
+
+## Advanced Paint brush
+- [ ] Left click creates a painted shape depending on selection in the primary colour in the colour palette.
+- [ ] Right click creates a painted shape depending on selection in the secondary colour in the colour palette.
+- [ ] Pressure will increase/decrease the pressure/intensity of the paint brush.
+- [ ] Step will increase/decrease the frequency of painting the selected shape.
+- [ ] Fade will allow your paint stroke to fade near the end of the stroke.
