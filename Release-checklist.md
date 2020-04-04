@@ -15,11 +15,11 @@ https://github.com/PhotoFlare/photoflare/blob/master/installers/PhotoFlare.aip
 https://github.com/PhotoFlare/photoflare-pkg/blob/master/debian/changelog
 - Update control (optional)  
 https://github.com/PhotoFlare/photoflare-pkg/blob/master/debian/control  
-- Update Flathub config
-https://github.com/flathub/io.photoflare.photoflare/blob/master/io.photoflare.photoflare.json
 
 ### Final steps
 - Update release on readme  
 https://github.com/PhotoFlare/photoflare/blob/master/.github/README.md
 - Update dev/stable versions for update manager  
-https://github.com/PhotoFlare/photoflare/tree/master/versions
+https://github.com/PhotoFlare/photoflare/tree/master/versions  
+- Update Flathub config
+https://github.com/flathub/io.photoflare.photoflare/blob/master/io.photoflare.photoflare.json
