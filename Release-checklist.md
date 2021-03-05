@@ -1,6 +1,6 @@
 ### Source
 - Update main version  
-https://github.com/PhotoFlare/photoflare/blob/master/src/main.cpp#L43
+https://github.com/PhotoFlare/photoflare/blob/master/src/main.cpp#L44
 - Update manpage  
 https://github.com/PhotoFlare/photoflare/blob/master/photoflare.1
 - Update appData  
