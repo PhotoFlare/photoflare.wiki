@@ -12,12 +12,6 @@ https://github.com/PhotoFlare/photoflare/blob/master/installers/deb/DEBIAN/contr
 - Update Windows config file
 https://github.com/PhotoFlare/photoflare/blob/master/installers/Photoflare.aip
 
-### PPA
-- Update changelog  
-https://github.com/PhotoFlare/photoflare-pkg/blob/master/debian/changelog
-- Update control (optional)  
-https://github.com/PhotoFlare/photoflare-pkg/blob/master/debian/control  
-
 ### Final steps
 - Update release on readme  
 https://github.com/PhotoFlare/photoflare/blob/master/.github/README.md
@@ -25,3 +19,9 @@ https://github.com/PhotoFlare/photoflare/blob/master/.github/README.md
 https://github.com/PhotoFlare/photoflare/tree/master/versions  
 - Update Flathub config
 https://github.com/flathub/io.photoflare.photoflare/blob/master/io.photoflare.photoflare.json
+
+### PPA
+- Update changelog  
+https://github.com/PhotoFlare/photoflare-pkg/blob/master/debian/changelog
+- Update control (optional)  
+https://github.com/PhotoFlare/photoflare-pkg/blob/master/debian/control  
