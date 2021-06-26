@@ -10,7 +10,7 @@ https://github.com/PhotoFlare/photoflare/blob/master/snap/snapcraft.yaml
 - Update Debian
 https://github.com/PhotoFlare/photoflare/blob/master/installers/deb/DEBIAN/control
 - Update Windows config file
-https://github.com/PhotoFlare/photoflare/blob/master/installers/PhotoFlare.aip
+https://github.com/PhotoFlare/photoflare/blob/master/installers/Photoflare.aip
 
 ### PPA
 - Update changelog  
